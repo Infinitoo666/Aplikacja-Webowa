@@ -8,53 +8,111 @@
     <link rel="icon" href="./source/favicon.png"/>
   </head>
   <body>
-    <main class="main-container">
+    <header>
       <nav class="nav-island">
         <a href="./podstrony/zespol_wsparcia.html" style="color: white">Zespół wsparcia</a>
         <a href="./podstrony/projekty.html" style="color: white">Projekty</a>
         <a href="./podstrony/kontakt.html" style="color: white">Kontakt</a>
       </nav>
+    </header>
+  
+    <main class="main-container">
+      <section class="hero-section">
+        <p class="hero-gretting">Hej, jestem <span>Mariusz Hałek</span></p>
 
-      <h1 style="color: #fff; ">Witaj na mojej stronie!</h1>
+        <div class="hero-grid">
+          <div class="hero-left">
+            <span class="role-tag">JUNIOR</span>
+            <h1 class="role-title">WEB<br />DEVELOPER</h1>
 
-      <p style="color: #fff; ">Jestem Mariusz Hałek studentem informatyki na AGH. Aktualnie tworzę projekt <a href="./podstrony/projekty.html#majsterapp" style="color: var(--green2); ">MajsterApp</a>, gdzie uczę się tworzenia interaktywnego serwisu webowego.</p>
+            <a href="https://github.com/Infinitoo666" target="_blank" class="github-icon-btn">
+              <img src="./source/icons/github.svg" alt="GitHub Logo"/>
+            </a>
+          </div>
+          
+          <div class="hero-right">
+            <h2 class="hero-status">Student Informatyki na <span> AGH</span><img src="./source/icons/WI.svg" alt="Logo Wydziału Informatyki AGH" class="agh-logo" /></h2>
+            <p class="hero-description">
+              Tworzę aplikacje webowe i mobilne, łącząc frontend z własnym zapleczem bazodanowym. Obecnie rozwijam projekt 
+              <a href="./podstrony/projekty.html#majsterapp" class="text-highlight">MajsterApp</a>.
+            </p>
+          </div>  
+        </div>
+      </section>
+
+      <section class="current-project-section">
+        <div class="project-header">
+          <h2>Aktualnie budowany projekt</h2>
+        </div>
+
+        <div class="project-container">
+          <div class="project-info">
+            <h3><span style="color: white;">Majster</span>App</h3>
+            <p class="project-desc">
+              Aplikacja webowa (PWA) stworzona z myślą o małych serwisach sprzętów. Usprawnia zapisywanie zleceń i zastępuje papierowe notatki nowoczesnym panelem warsztatowy.
+            </p>
+
+            <ul class="project-features">
+              <li>Cyfrowy rejestr napraw i baza klientów w jednym miejscu</li>
+              <li>Generowanie i drukowanie etykiek z kodami QR na sprzęty</li>
+              <li>Automatyczne generowanie powiadomień sms i wybieranie telefonu</li>
+              <li>Szybkie skanowanie zleceń aparatem telefonu</li>
+            </ul>
+
+            <div class="project-actions">
+              <a href="https://demo.mariuszhalek.dev" target="_blank" class="project-btn">Zobacz demo</a>
+              <a href="./podstrony/projekty.html#majsterapp" class="project-btn">Dowiedz się więcej</a>
+            </div>
+          </div>
+
+          <div class="project-preview">
+            <div class="image-frame">
+              <img src="./source/majsterapp.png" alt="Podgląd aplikacji MajsterApp" class="project-img"/>
+              <img src="./source/project-gallery/kanban.png" alt="Podgląd formularzy" class="project-img">
+              
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+
+
+      <section class="skill-section">
+        <h2>Technologie i języki</h2>
+        <p>Które znam i wykorzystuję w swoich projektach</p>
+        <div class="skill-list">
+          <span class="skill-item">
+            <img src="./source/icons/html.svg" alt="HTML5 Logo" class="skill-icon" />
+            HTML
+          </span>
+          <span class="skill-item">
+            <img src="./source/icons/css.svg" alt="CSS3 Logo" class="skill-icon" />
+            CSS
+          </span>
+          <span class="skill-item">
+            <img src="./source/icons/python.svg" alt="Python Logo" class="skill-icon" />
+            Python
+          </span>
+          <span class="skill-item">
+            <img src="./source/icons/javascript.svg" alt="JavaScript Logo" class="skill-icon" />
+            JavaScript
+          </span>
+          <span class="skill-item">
+            <img src="./source/icons/sql.svg" alt="SQL Logo" class="skill-icon" />
+            SQL
+          </span>
+          <span class="skill-item">
+            <img src="./source/icons/linux.svg" alt="Linux Logo" class="skill-icon" />
+            Linux
+          </span>
+          <span class="skill-item">
+            <img src="./source/icons/git.svg" alt="Git Logo" class="skill-icon" />
+            Git
+          </span>
+        </div>
+      </section>
     </main>
-
-    <section class="skill-section">
-      <h2>Technologie i języki</h2>
-      <p>Które znam i wykorzystuję w swoich projektach</p>
-      <div class="skill-list">
-        <span class="skill-item">
-          <img src="./source/icons/html.svg" alt="HTML5 Logo" class="skill-icon" />
-          HTML
-        </span>
-        <span class="skill-item">
-          <img src="./source/icons/css.svg" alt="CSS3 Logo" class="skill-icon" />
-          CSS
-        </span>
-        <span class="skill-item">
-          <img src="./source/icons/python.svg" alt="Python Logo" class="skill-icon" />
-          Python
-        </span>
-        <span class="skill-item">
-          <img src="./source/icons/javascript.svg" alt="JavaScript Logo" class="skill-icon" />
-          JavaScript
-        </span>
-        <span class="skill-item">
-          <img src="./source/icons/sql.svg" alt="SQL Logo" class="skill-icon" />
-          SQL
-        </span>
-        <span class="skill-item">
-          <img src="./source/icons/linux.svg" alt="Linux Logo" class="skill-icon" />
-          Linux
-        </span>
-        <span class="skill-item">
-          <img src="./source/icons/git.svg" alt="Git Logo" class="skill-icon" />
-          Git
-        </span>
-      </div>
-    </section>
-
     <footer>
       <p>Autor: Mariusz Hałek</p>
     </footer>
