@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Wyswietlanie API</title>
+    <link
+      rel="stylesheet"
+      href="./style.css"
+    />
+  </head>
+  <body>
+    <main class="main-container">
+      <h1>Wielkie pobieranie danych z API</h1>
+    </main>
+    <h2>Lista produktów</h2>
+
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Wyszukaj produkty" />
+        <select id="sortSelect">
+            <option value="original">Oryginalna kolejność</option>
+            <option value="name-asc"> Rosnąco (A-Z)</option>
+            <option value="name-desc"> Malejąco (Z-A)</option>
+        </select>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>zdjęcie</th>
+                <th>Tytuł</th>
+                <th>Opis</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody">
+
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
