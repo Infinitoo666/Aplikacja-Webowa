@@ -1,0 +1,69 @@
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoic3R1ZGVudEBhZ2guZWR1LnBsIiwiaWF0IjoxNzk2NTAwOTg0LCJleHAiOjE3OTY1MDgxODR9.2C1Xm8W2WW-Z5elL1M1u7G2oeRB6gLVFEMkbF2DMFbY
+
+### 1. Rejestracja użytkownika
+POST http://localhost:3003/api/register
+Content-Type: application/json
+
+{
+  "email": "student@agh.edu.pl",
+  "password": "tajnehaslo123"
+}
+
+### 2. Logowanie użytkownika (zwraca token JWT)
+POST http://localhost:3003/api/login
+Content-Type: application/json
+
+{
+  "email": "student@agh.edu.pl",
+  "password": "tajnehaslo123"
+}
+
+### 3. Dodaj książkę (wymaga JWT)
+POST http://localhost:3001/api/books
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "title": "Wiedźmin: Ostatnie życzenie",
+  "author": "Andrzej Sapkowski",
+  "year": 1993
+}
+
+### 4. Pobierz wszystkie książki
+GET http://localhost:3001/api/books
+
+### 5. Pobierz książkę po ID
+GET http://localhost:3001/api/books/1
+
+### 6. Usuń książkę po ID (wymaga JWT)
+DELETE http://localhost:3001/api/books/1
+Authorization: Bearer {{token}}
+
+
+
+### 7. Dodaj zamówienie (wymaga JWT + sprawdza czy bookId=1 istnieje w Serwisie 1)
+POST http://localhost:3002/api/orders
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "bookId": 2,
+  "quantity": 2
+}
+
+### 8. Pobierz zamówienia użytkownika o ID = 1
+GET http://localhost:3002/api/orders/1
+
+### 9. Zaktualizuj ilość w zamówieniu o ID = 1 (wymaga JWT)
+PATCH http://localhost:3002/api/orders/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "quantity": 5
+}
+
+### 10. Usuń zamówienie o ID = 1 (wymaga JWT)
+DELETE http://localhost:3002/api/orders/1
+Authorization: Bearer {{token}}
